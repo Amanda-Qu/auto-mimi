@@ -21,6 +21,7 @@
 - `docs/wiring.md`：接线说明
 - `docs/test-log.md`：到货和功能测试记录
 - `docs/decision-log.md`：关键选择的理由
+- `docs/project-log.md`：对话整理出的项目推进日志
 - `docs/safety-checklist.md`：安全检查清单
 - `archive/rejected-parts.md`：淘汰件记录
 - `firmware/`：ESP32 程序
@@ -36,4 +37,26 @@
 - 至少 50 条以上评价
 - 差评和追评中没有明显功能性瑕疵
 - 页面不显示评价、差评或追评时，标记为“不可核验”
+
+## 同步方式
+
+另一台电脑可以通过 GitHub 克隆本项目：
+
+```powershell
+git clone https://github.com/Amanda-Qu/auto-mimi.git
+```
+
+更新本地项目：
+
+```powershell
+git pull
+```
+
+提交并同步新记录：
+
+```powershell
+git add .
+git commit -m "更新项目记录"
+git push
+```
 
