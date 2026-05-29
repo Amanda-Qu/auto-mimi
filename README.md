@@ -19,6 +19,7 @@
 - `docs/bom.md`：最终物料清单
 - `docs/shopping.md`：淘宝筛选、候选、已购、淘汰记录
 - `docs/wiring.md`：接线说明
+- `docs/esp32-first-test.md`：ESP32 首次上电和烧录测试
 - `docs/test-log.md`：到货和功能测试记录
 - `docs/decision-log.md`：关键选择的理由
 - `docs/project-log.md`：对话整理出的项目推进日志
